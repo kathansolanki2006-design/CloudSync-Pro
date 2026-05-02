@@ -1,0 +1,125 @@
+/* General Page Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Pricing Container */
+.pricing-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Pricing Card Styling */
+.pricing-card {
+  background: white;
+  border-radius: 15px;
+  padding: 40px 30px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+/* Hover Effect */
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Highlighted 'Popular' Card */
+.popular {
+  border: 2px solid #6c5ce7;
+  transform: scale(1.05);
+}
+
+.popular:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+/* Popular Badge */
+.badge {
+  background: #6c5ce7;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Typography */
+.plan-title {
+  margin: 0;
+  color: #333;
+  font-size: 24px;
+}
+
+.plan-price {
+  font-size: 40px;
+  font-weight: bold;
+  color: #2d3436;
+  margin: 20px 0;
+}
+
+.plan-price span {
+  font-size: 16px;
+  color: #b2bec3;
+  font-weight: normal;
+}
+
+/* Features List */
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 30px 0;
+  color: #636e72;
+}
+
+.plan-features li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.plan-features li:last-child {
+  border-bottom: none;
+}
+
+/* Buttons */
+.plan-btn {
+  background: #f1f2f6;
+  color: #2d3436;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+}
+
+.plan-btn:hover {
+  background: #dfe4ea;
+}
+
+.btn-popular {
+  background: #6c5ce7;
+  color: white;
+}
+
+.btn-popular:hover {
+  background: #5b4bc4;
+}
